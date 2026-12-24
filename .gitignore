@@ -1,0 +1,5 @@
+identifiants*.csv
+*.log
+*.tar.gz
+__pycache__/
+preuves/
