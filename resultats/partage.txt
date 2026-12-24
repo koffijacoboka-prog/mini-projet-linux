@@ -1,0 +1,7 @@
+2770 gi1 /srv/groupes/gi1
+660 gi1 /srv/groupes/gi1/note
+Écriture par deux membres validée. Autre groupe refusé.
+8 sauvegardes, 7 versions conservées (2 à 8).
+Restauration, SGID et ACL vérifiés.
+Source absente : échec journalisé, rotation suspendue.
+0 2 * * * root /usr/local/sbin/sauvegarde_homes.sh

@@ -1,0 +1,11 @@
+$ ./creer_comptes.sh -n /tmp/excel.csv
+2026-12-24 15:33:02 +0100 | SIMULATION | aucune écriture
+2026-12-24 15:33:02 +0100 | Création du groupe gi1
+2026-12-24 15:33:02 +0100 | Partage /srv/groupes/gi1 | SGID 2770 et ACL par défaut
+2026-12-24 15:33:02 +0100 | Création de salaoui | gi1 | /home/salaoui (700) | /bin/bash
+...
+2026-12-24 15:33:02 +0100 | Ignoré : root existe déjà
+2026-12-24 15:33:02 +0100 | Ignoré : salaoui existe déjà
+2026-12-24 15:33:02 +0100 | Bilan | créés=5 ignorés=2 erreurs=0
+Code obtenu = 0 (attendu 0)
+Aucun changement sur les comptes ni les dossiers.

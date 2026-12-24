@@ -1,0 +1,4 @@
+ShellCheck - shell script analysis tool
+version: 0.10.0
+$ shellcheck creer_comptes.sh sauvegarde_homes.sh
+Code obtenu = 0 (attendu 0)

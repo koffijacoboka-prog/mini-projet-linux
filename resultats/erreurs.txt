@@ -1,0 +1,14 @@
+$ runuser -u nobody -- ./creer_comptes.sh etudiants.csv
+Erreur : exécution réservée à root.
+Code obtenu = 1 (attendu 1)
+$ ./creer_comptes.sh absent.csv
+Usage : ./creer_comptes.sh [-n] etudiants.csv | ./creer_comptes.sh -h
+Code obtenu = 2 (attendu 2)
+$ ./creer_comptes.sh tests/erreurs.csv
+2026-12-24 15:33:02 +0100 | Début de l'import
+2026-12-24 15:33:02 +0100 | ERREUR ligne 2 | format CSV, login, nom ou groupe invalide
+2026-12-24 15:33:02 +0100 | ERREUR ligne 3 | format CSV, login, nom ou groupe invalide
+2026-12-24 15:33:02 +0100 | ERREUR ligne 4 | format CSV, login, nom ou groupe invalide
+2026-12-24 15:33:02 +0100 | ERREUR ligne 5 | format CSV, login, nom ou groupe invalide
+2026-12-24 15:33:02 +0100 | Bilan | créés=0 ignorés=0 erreurs=4
+Code obtenu = 3 (attendu 3)
