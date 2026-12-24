@@ -1,0 +1,5 @@
+login;nom;prenom;groupe
+AB;Alaoui;Sara;gi1
+badlogin;Test;Compte;../admin
+sansnom;;Paul;gi2
+testabc;Test;Paul;gi2;extra
